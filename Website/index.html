@@ -1,0 +1,126 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Debug++</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <h2>Debug++</h2>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#how-it-works">How It Works</a></li>
+                <li><a href="#workspace">Start Debugging</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
+            <button class="nav-btn" onclick="document.getElementById('workspace').scrollIntoView({behavior:'smooth'})">Get Started</button>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <p class="wel">WELCOME TO DEBUG++</p>
+        <h1>Don't just fix bugs. Understand them.</h1>
+        <p class="descrip">Your intelligent C++ learning companion. Find errors, understand why they happen, and learn to fix them yourself.</p>
+        <button onclick="document.getElementById('workspace').scrollIntoView({behavior:'smooth'})">Start Debugging!</button>
+    </section>
+
+    <section class="how-it-works" id="how-it-works">
+        <h2>How Debug++ Works</h2>
+
+        <div>
+            <h3>01. Write Code</h3>
+            <p>Submit your C++ code and the problem you are trying to solve.</p>
+        </div>
+
+        <div>
+            <h3>02. Find Errors</h3>
+            <p>Discover your mistakes and understand why they are happening.</p>
+        </div>
+
+        <div>
+            <h3>03. Learn & Fix</h3>
+            <p>Correct your code yourself and improve your programming skills.</p>
+        </div>
+    </section>
+   
+    <section class="workspace" id="workspace">
+        <h2>AI Debugging Workspace</h2>
+
+        <p class="workspace-description">Enter your problem and C++ code below. Let's understand your mistakes!</p>
+
+        <div class="input-area">
+            <h3>Problem Statement</h3>
+            <textarea id="problem" placeholder="Paste your programming problem here..."></textarea>
+        </div>
+
+        <div class="input-area">
+            <h3>C++ Code</h3>
+            <textarea id="code" placeholder="Write your C++ code here..."></textarea>
+        </div>
+
+        <button id="analyze-btn">Analyze My Code</button>
+
+        <div class="result-area" id="result-area">
+            <h3>Analysis Results</h3>
+
+            <div class="error-box">
+                <h4 id="result-title">Analysis Status</h4>
+                <p id="error-message">Your analysis will appear here.</p>
+            </div>
+
+            <div class="explanation-box">
+                <h4>Why Is This Happening?</h4>
+                <p id="error-explanation">Your explanation will appear here.</p>
+            </div>
+
+            <div class="hint-box">
+                <h4>Think Before You Fix!</h4>
+                <p id="error-hint">Helpful hints will appear here.</p>
+            </div>
+
+            <div class="reset-box">
+                <h4>Ready to Try Again?</h4>
+                <p>Correct your code yourself and submit it again.</p>
+                <button id="reset-btn">Clear Workspace</button>
+            </div>
+        </div>
+    </section>
+     <section class="about" id="about">
+    <h2>About the Creator</h2>
+
+    <div class="about-card">
+        <h3>Abdul Moeed</h3>
+        <p class="about-role">Creator of Debug++</p>
+        <p class="about-description">
+            Hello! I'm Abdul Moeed, the creator of Debug++.
+            I developed this platform with the idea of helping
+            students understand programming errors instead of
+            simply providing them with corrected code.
+            My goal is to make learning C++ easier, more interactive,
+            and more effective for beginners.
+        </p>
+        <div class="contact-info">
+        <h4>Want to Connect?</h4>
+        <p>
+            Have suggestions, feedback, or want to contribute to Debug++?
+            I'd love to hear from you!
+        </p>
+
+        <p class="contact-email">
+        Email: abdulmoeed.riaz@gmail.com
+        </p>
+
+        <a href="mailto:abdulmoeed.riaz@gmail.com" class="contact-btn">
+            Contact Me</a>
+        </div>
+        </div>
+    </section>
+    <script src="script.js"></script>
+
+</body>
+</html>
