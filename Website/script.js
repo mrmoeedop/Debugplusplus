@@ -177,11 +177,20 @@ function checkSemicolons(code, issues) {
             continue;
         }
 
-        if (/^(#|else\b|if\s*\(|for\s*\(|while\s*\(|switch\s*\(|case\b|default\s*:|do\b|try\b|catch\s*\(|class\b|struct\b|enum\b|namespace\b|using\s+namespace\b)/.test(line)) {
+        if (
+            /^(#|else\b|if\s*\(|for\s*\(|while\s*\(|switch\s*\(|case\b|default\s*:|do\b|try\b|catch\s*\(|class\b|struct\b|enum\b|namespace\b|using\s+namespace\b)/.test(line)
+        ) {
             continue;
         }
 
-        if (/^[{}]/.test(line) || /[{}]\s*$/.test(line)) {
+        if (
+            /^[{}]/.test(line) ||
+            /[{}]\s*$/.test(line)
+        ) {
+            continue;
+        }
+
+        if (/^(int|void|double|float|char|bool|string|long|short)\s+\w+\s*\([^;]*\)\s*(const\s*)?$/.test(line)) {
             continue;
         }
 
